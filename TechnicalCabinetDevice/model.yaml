@@ -5,36 +5,36 @@ TechnicalCabinetDevice:
       description: The mailing address
       properties:
         addressCountry:
-          description: 'The country. For example, Spain'
+          description: The country. For example, Spain
           type: string
           x-ngsi:
             model: https://schema.org/addressCountry
             type: Property
         addressLocality:
-          description: 'The locality in which the street address is, and which is in the region'
+          description: The locality in which the street address is, and which is in the region
           type: string
           x-ngsi:
             model: https://schema.org/addressLocality
             type: Property
         addressRegion:
-          description: 'The region in which the locality is, and which is in the country'
+          description: The region in which the locality is, and which is in the country
           type: string
           x-ngsi:
             model: https://schema.org/addressRegion
             type: Property
         district:
-          description: 'A district is a type of administrative division that, in some countries, is managed by the local government'
+          description: A district is a type of administrative division that, in some countries, is managed by the local government
           type: string
           x-ngsi:
             type: Property
         postOfficeBoxNumber:
-          description: 'The post office box number for PO box addresses. For example, 03578'
+          description: The post office box number for PO box addresses. For example, 03578
           type: string
           x-ngsi:
             model: https://schema.org/postOfficeBoxNumber
             type: Property
         postalCode:
-          description: 'The postal code. For example, 24004'
+          description: The postal code. For example, 24004
           type: string
           x-ngsi:
             model: https://schema.org/https://schema.org/postalCode
@@ -60,7 +60,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     application:
-      description: 'Target application of the Device regarding the environment. A combination of these values. Enum:''commercial, distributionService, industrial, other, publicWorks, road, tertiary, urbanService'''
+      description: Target application of the Device regarding the environment. A combination of these values. Enum:'commercial, distributionService, industrial, other, publicWorks, road, tertiary, urbanService'
       items:
         enum:
           - commercial
@@ -117,7 +117,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     designMaterials:
-      description: 'Design materials to build the cabinet. A combination of  these values. Enum:''ABS-Plastic, aluminum, fiberGlass, galvanizedSteel, other, polyester, stainlessSteel'''
+      description: Design materials to build the cabinet. A combination of  these values. Enum:'ABS-Plastic, aluminum, fiberGlass, galvanizedSteel, other, polyester, stainlessSteel'
       items:
         enum:
           - ABS-Plastic
@@ -132,10 +132,10 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     dimension:
-      description: 'The format is structured by a sub-property of 3 items. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **CMT** represents Centimeter'
+      description: The format is structured by a sub-property of 3 items. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **CMT** represents Centimeter
       properties:
         depth:
-          description: ""
+          description: ''
           minimum: 0
           type: number
           x-ngsi:
@@ -144,7 +144,7 @@ TechnicalCabinetDevice:
           minimum: 0
           type: number
         width:
-          description: ""
+          description: ''
           minimum: 0
           type: number
           x-ngsi:
@@ -160,7 +160,7 @@ TechnicalCabinetDevice:
         model: https://schema.org/URL
         type: Property
     doorClosingMode:
-      description: 'Door closing mode. A unique value of these values. Enum:''fixedHandle, other, revolvingHandle, triangleHandle'''
+      description: Door closing mode. A unique value of these values. Enum:'fixedHandle, other, revolvingHandle, triangleHandle'
       items:
         enum:
           - fixedHandle
@@ -177,13 +177,13 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     doorOpeningAngle:
-      description: 'Door opening angle expressed in decimal degrees with a range from 0 to 180 degree. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **DD** represents Decimal Degrees'
+      description: Door opening angle expressed in decimal degrees with a range from 0 to 180 degree. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **DD** represents Decimal Degrees
       minimum: 0
       type: number
       x-ngsi:
         type: Property
     doorType:
-      description: 'Type of door of the technical Cabinet. A unique value of these values. Enum:''mixed, other, solid, transparent'''
+      description: Type of door of the technical Cabinet. A unique value of these values. Enum:'mixed, other, solid, transparent'
       enum:
         - mixed
         - other
@@ -193,7 +193,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     exteriorCoating:
-      description: 'Interior Coating. A combination of these values. Enum:''fiberGlass, other, plastic, polyester, polyesterResin, steel'
+      description: Interior Coating. A combination of these values. Enum:'fiberGlass, other, plastic, polyester, polyesterResin, steel
       items:
         enum:
           - fiberGlass
@@ -207,7 +207,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     exteriorFinish:
-      description: 'Exterior finish. A combination of these values. Enum:''graffiti, other, raised, roughcast, smooth, textured'''
+      description: Exterior finish. A combination of these values. Enum:'graffiti, other, raised, roughcast, smooth, textured'
       items:
         enum:
           - graffiti
@@ -236,9 +236,9 @@ TechnicalCabinetDevice:
             type: Property
       description: Unique identifier of the entity
       x-ngsi:
-        type: Property
+        type: Relationship
     installationCondition:
-      description: 'Condition and possibility of use in the following environments. A combination of these values. Enum:''desert, dust, extremeCold, extremeClimate, extremeHeat, extremeHumidity, marine, none, other, saline, seismic, sand'''
+      description: Condition and possibility of use in the following environments. A combination of these values. Enum:'desert, dust, extremeCold, extremeClimate, extremeHeat, extremeHumidity, marine, none, other, saline, seismic, sand'
       items:
         enum:
           - desert
@@ -258,7 +258,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     installationMode:
-      description: 'Positioning of the device in relation to a ground reference system. Enum:''aerial, ground, other, pole, roofing, underground, wall'''
+      description: Positioning of the device in relation to a ground reference system. Enum:'aerial, ground, other, pole, roofing, underground, wall'
       enum:
         - aerial
         - ground
@@ -272,7 +272,7 @@ TechnicalCabinetDevice:
         model: https://schema.org/Text
         type: Property
     interiorCoating:
-      description: 'Interior Coating. A combination of these values. Enum:''fiberGlass, heatInsulating, other, plastic, polyester, polyesterResin, steel'''
+      description: Interior Coating. A combination of these values. Enum:'fiberGlass, heatInsulating, other, plastic, polyester, polyesterResin, steel'
       items:
         enum:
           - fiberGlass
@@ -287,7 +287,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     internalDimension:
-      description: 'Internal dimension corresponding to the place to work inside the technical cabinet. The format is structured by a sub-property of 3 items. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **CMT** represents Centimeter'
+      description: Internal dimension corresponding to the place to work inside the technical cabinet. The format is structured by a sub-property of 3 items. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **CMT** represents Centimeter
       properties:
         depth:
           minimum: 0
@@ -303,20 +303,26 @@ TechnicalCabinetDevice:
         model: https://schema.org/StructuredValue
         type: Property
     location:
-      description: 'Geojson reference to the item. It can be Point, LineString, Polygon, MultiPoint, MultiLineString or MultiPolygon'
+      description: Geojson reference to the item. It can be Point, LineString, Polygon, MultiPoint, MultiLineString or MultiPolygon
       oneOf:
         - description: Geojson reference to the item. Point
           properties:
             bbox:
+              description: BBox of the  Point
               items:
                 type: number
               minItems: 4
               type: array
+              x-ngsi:
+                type: Property
             coordinates:
+              description: Coordinates of the Point
               items:
                 type: number
               minItems: 2
               type: array
+              x-ngsi:
+                type: Property
             type:
               enum:
                 - Point
@@ -331,11 +337,15 @@ TechnicalCabinetDevice:
         - description: Geojson reference to the item. LineString
           properties:
             bbox:
+              description: BBox coordinates of the LineString
               items:
                 type: number
               minItems: 4
               type: array
+              x-ngsi:
+                type: Property
             coordinates:
+              description: Coordinates of the LineString
               items:
                 items:
                   type: number
@@ -343,6 +353,8 @@ TechnicalCabinetDevice:
                 type: array
               minItems: 2
               type: array
+              x-ngsi:
+                type: Property
             type:
               enum:
                 - LineString
@@ -357,11 +369,15 @@ TechnicalCabinetDevice:
         - description: Geojson reference to the item. Polygon
           properties:
             bbox:
+              description: BBox coordinates of the Polygon
               items:
                 type: number
               minItems: 4
               type: array
+              x-ngsi:
+                type: Property
             coordinates:
+              description: Coordinates of the Polygon
               items:
                 items:
                   items:
@@ -371,6 +387,8 @@ TechnicalCabinetDevice:
                 minItems: 4
                 type: array
               type: array
+              x-ngsi:
+                type: Property
             type:
               enum:
                 - Polygon
@@ -385,17 +403,23 @@ TechnicalCabinetDevice:
         - description: Geojson reference to the item. MultiPoint
           properties:
             bbox:
+              description: BBox coordinates of the LineString
               items:
                 type: number
               minItems: 4
               type: array
+              x-ngsi:
+                type: Property
             coordinates:
+              description: Coordinates of the MulitPoint
               items:
                 items:
                   type: number
                 minItems: 2
                 type: array
               type: array
+              x-ngsi:
+                type: Property
             type:
               enum:
                 - MultiPoint
@@ -410,11 +434,15 @@ TechnicalCabinetDevice:
         - description: Geojson reference to the item. MultiLineString
           properties:
             bbox:
+              description: BBox coordinates of the LineString
               items:
                 type: number
               minItems: 4
               type: array
+              x-ngsi:
+                type: Property
             coordinates:
+              description: Coordinates of the MultiLineString
               items:
                 items:
                   items:
@@ -424,6 +452,8 @@ TechnicalCabinetDevice:
                 minItems: 2
                 type: array
               type: array
+              x-ngsi:
+                type: Property
             type:
               enum:
                 - MultiLineString
@@ -443,6 +473,7 @@ TechnicalCabinetDevice:
               minItems: 4
               type: array
             coordinates:
+              description: Coordinates of the MultiPolygon
               items:
                 items:
                   items:
@@ -454,6 +485,8 @@ TechnicalCabinetDevice:
                   type: array
                 type: array
               type: array
+              x-ngsi:
+                type: Property
             type:
               enum:
                 - MultiPolygon
@@ -474,7 +507,7 @@ TechnicalCabinetDevice:
         model: https://schema.org/manufacturer
         type: Property
     maximumSystemVoltage:
-      description: 'Maximum system voltage permitted for the **module**. The unit code (text) is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **VLT** represents Volt'
+      description: Maximum system voltage permitted for the **module**. The unit code (text) is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **VLT** represents Volt
       minimum: 0
       type: number
       x-ngsi:
@@ -490,7 +523,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     operatingTemperature:
-      description: 'Ambient operating temperature range. This is the minimum and maximum resistance to cold and heat. The format is structured by a sub-property of 2 items. The unit code (text) is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **CEL** represents Degree Celsius'
+      description: Ambient operating temperature range. This is the minimum and maximum resistance to cold and heat. The format is structured by a sub-property of 2 items. The unit code (text) is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **CEL** represents Degree Celsius
       properties:
         max:
           minimum: 0
@@ -519,12 +552,12 @@ TechnicalCabinetDevice:
               type: Property
         description: Unique identifier of the entity
         x-ngsi:
-          type: Property
+          type: Relationship
       type: array
       x-ngsi:
         type: Property
     possibilityOfUse:
-      description: 'Possibility of use. A unique value. Enum:''mixed, mobile, other, stationary'''
+      description: Possibility of use. A unique value. Enum:'mixed, mobile, other, stationary'
       enum:
         - mixed
         - mobile
@@ -534,7 +567,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     protectionIK:
-      description: 'IK ''*Mecanic Protection*'' level relating to numeric classification for the degrees of protection provided by enclosures for electrical equipment against external mechanical impacts, according to International Electro technical Commission standard (EN 62-262). - IK varies from 0 (minimum resistance) to 10 (maximum resistance) which represents an Impact Energy (Unit Joule)'
+      description: IK '*Mecanic Protection*' level relating to numeric classification for the degrees of protection provided by enclosures for electrical equipment against external mechanical impacts, according to International Electro technical Commission standard (EN 62-262). - IK varies from 0 (minimum resistance) to 10 (maximum resistance) which represents an Impact Energy (Unit Joule)
       type: number
       x-ngsi:
         type: Property
@@ -544,7 +577,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     protectionOthers:
-      description: 'Others protection of the technical cabinet. A combination of these values. Enum:''abrasion, basement, dampProof, display, doorTearing, dust, forcedOpening, graffiti, insect, other, roofOverload, saltSpray, shielding, solar, vandalism, water'''
+      description: Others protection of the technical cabinet. A combination of these values. Enum:'abrasion, basement, dampProof, display, doorTearing, dust, forcedOpening, graffiti, insect, other, roofOverload, saltSpray, shielding, solar, vandalism, water'
       items:
         enum:
           - abrasion
@@ -585,7 +618,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Relationship
     refDeviceList:
-      description: 'A list of reference to the [Devices](https://github.com/smart-data-models/dataModel.Device/blob/master/Device/doc/spec.md) which are inside the technical Cabinet Device'
+      description: A list of reference to the [Devices](https://github.com/smart-data-models/dataModel.Device/blob/master/Device/doc/spec.md) which are inside the technical Cabinet Device
       items:
         anyOf:
           - description: Identifier format of any NGSI entity
@@ -617,7 +650,7 @@ TechnicalCabinetDevice:
           type: string
           x-ngsi:
             type: Property
-      description: 'Reference to a [PointOfInterest](https://github.com/smart-data-models/dataModel.PointOfInterest/blob/master/PointOfInterest/doc/spec.md) linked with the observation'
+      description: Reference to a [PointOfInterest](https://github.com/smart-data-models/dataModel.PointOfInterest/blob/master/PointOfInterest/doc/spec.md) linked with the observation
       x-ngsi:
         type: Relationship
     seeAlso:
@@ -639,7 +672,7 @@ TechnicalCabinetDevice:
         model: https://schema.org/serialNumber
         type: Property
     source:
-      description: 'A sequence of characters giving the original source of the entity data as a URL. Recommended to be the fully qualified domain name of the source provider, or the URL to the source object'
+      description: A sequence of characters giving the original source of the entity data as a URL. Recommended to be the fully qualified domain name of the source provider, or the URL to the source object
       type: string
       x-ngsi:
         type: Property
@@ -651,7 +684,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     typeOfUse:
-      description: 'Accepted use regarding its positioning in an indoor / outdoor environment. A unique value of these values. Enum:''indoor, mixed, outdoor, other'''
+      description: Accepted use regarding its positioning in an indoor / outdoor environment. A unique value of these values. Enum:'indoor, mixed, outdoor, other'
       enum:
         - indoor
         - mixed
@@ -661,7 +694,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     ventilationMode:
-      description: 'Ventilation mode. A combination of these values. Enum:''airConditioners, dehumidifier, none, other, selfVentilatedGills'''
+      description: Ventilation mode. A combination of these values. Enum:'airConditioners, dehumidifier, none, other, selfVentilatedGills'
       items:
         enum:
           - airConditioners
@@ -674,7 +707,7 @@ TechnicalCabinetDevice:
       x-ngsi:
         type: Property
     weight:
-      description: 'Weight of the item. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **KGM** represents Kilograms'
+      description: Weight of the item. The unit code (text) of measurement  is given using the [UN/CEFACT Common Codes](http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes). For instance, **KGM** represents Kilograms
       minimum: 0
       type: number
       x-ngsi:
@@ -688,8 +721,8 @@ TechnicalCabinetDevice:
     - typeOfUse
     - dimension
   type: object
-  x-derived-from: ""
-  x-disclaimer: 'Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2022 Contributors to Smart Data Models Program'
+  x-derived-from: ''
+  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2023 Contributors to Smart Data Models Program
   x-license-url: https://github.com/smart-data-models/dataModel.Energy/blob/master/TechnicalCabinetDevice/LICENSE.md
   x-model-schema: https://smart-data-models.github.io/data-models.Energy/TechnicalCabinetDevice/schema.json
   x-model-tags: Energy
